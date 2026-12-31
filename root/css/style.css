@@ -5,6 +5,10 @@ body {
   font-size: 16px;
   color: #f3f1fa;
   background-color: #0b1026;
+  background-image: url("../images/space-background.png");
+  background-position: left top;
+  background-size: auto 1000px;
+  background-repeat: repeat-y;
   min-height: 100vh;
 }
 
@@ -77,6 +81,11 @@ ul, ol {
 }
 
 /* Home: a single column of horizontal planet links on mobile */
+.home-page {
+  background-image: url("../images/home-mobile-background.png");
+  background-size: auto 1670px;
+}
+
 .home-main {
   width: calc(100% - 56px);
   max-width: 1170px;
@@ -92,10 +101,10 @@ ul, ol {
 }
 .planet-link {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 130px) minmax(0, 1fr);
   align-items: center;
   gap: 12px;
-  text-align: center;
+  min-height: 145px;
   padding: 12px 14px;
   background: #0c1026;
   border: 2px solid #454c79;
@@ -105,11 +114,24 @@ ul, ol {
   font-weight: bold;
   text-decoration: none;
 }
+/* Keep a consistent image area without distorting the original planet artwork. */
+.planet-link img {
+  width: 100%;
+  max-width: 130px;
+  height: 116px;
+  object-fit: contain;
+  justify-self: center;
+}
 .planet-link:hover {
   border-color: #f9e52e;
 }
 
 /* Character grid */
+.characters-page {
+  background-image: url("../images/characters-mobile-background.png");
+  background-size: auto 1870px;
+}
+
 .characters-main {
   width: calc(100% - 56px);
   max-width: 1220px;
@@ -145,6 +167,11 @@ ul, ol {
 }
 
 /* Bio pages */
+.bio-page {
+  background-image: url("../images/bio-mobile-background.png");
+  background-size: auto 1712px;
+}
+
 .bio-main {
   width: calc(100% - 50px);
   max-width: 1100px;
