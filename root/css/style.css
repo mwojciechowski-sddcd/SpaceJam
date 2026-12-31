@@ -150,9 +150,16 @@ ul, ol {
 .character-card {
   min-width: 0;
   padding: 18px;
+  min-height: 384px;
   background: #15152e;
   border: 2px solid #454c79;
   border-radius: 18px;
+}
+.character-card img {
+  width: 100%;
+  aspect-ratio: 294 / 263;
+  object-fit: contain;
+  margin-bottom: 12px;
 }
 .character-card h2 {
   font-size: 25px;
@@ -176,6 +183,22 @@ ul, ol {
   width: calc(100% - 50px);
   max-width: 1100px;
   margin: 20px auto;
+}
+
+.bio-photo {
+  max-width: 400px;
+  width: 100%;
+  padding: 12px;
+  margin: auto;
+  background: #15152e;
+  border: 1px solid #454c79;
+  border-radius: 12px;
+}
+
+.bio-photo img {
+  width: 100%;
+  aspect-ratio: 344 / 292;
+  object-fit: contain;
 }
 
 .biography {
@@ -221,7 +244,7 @@ ul, ol {
   margin: 16px 0;
 }
 
-.card {
+.card, .slide {
   background: #15152e;
   border: 1px solid #454c79;
   border-radius: 12px;
@@ -299,6 +322,19 @@ caption {
   margin: 20px 0;
 }
 
+.slides {
+  display: grid;
+  gap: 12px;
+}
+
+.gallery-image {
+  width: 100%;
+  max-width: 700px;
+  max-height: 380px;
+  object-fit: contain;
+  margin: 0 auto 12px;
+}
+
 .site-footer {
   text-align: center;
   margin: 30px auto 22px;
@@ -316,7 +352,71 @@ caption {
   margin: 0;
 }
 
-/* Content details */
+/* Local film photographs, portraits and artwork */
+.photo-figure {
+  margin: 0;
+  text-align: center;
+  min-width: 0;
+}
+
+.photo-image {
+  width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+figcaption {
+  color: #b8eaff;
+  font-size: 14px;
+  padding: 8px 0;
+  text-align: center;
+}
+
+.feature-photo {
+  margin: 0 auto 24px;
+  max-width: 740px;
+}
+
+.feature-photo img {
+  max-height: 450px;
+}
+
+.card-image {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  margin-bottom: 16px;
+  background: #0c1026;
+  border-radius: 8px;
+}
+
+.portrait, .player-photo {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  margin-bottom: 16px;
+  background: #0c1026;
+  border-radius: 8px;
+}
+
+.image-pair, .sketch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.image-pair img {
+  height: 170px;
+}
+
+.sketch-grid img {
+  height: 150px;
+  background: white;
+  border-radius: 6px;
+}
+
 .story-section {
   display: grid;
   gap: 12px;
@@ -327,8 +427,29 @@ caption {
   margin: 0;
 }
 
+.story-section img {
+  max-height: 250px;
+}
+
 .souvenir-card {
   text-align: center;
+}
+
+.souvenir-image {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  margin: 0 auto 12px;
+}
+
+.souvenir-image.pattern {
+  width: 100px;
+  height: 100px;
+}
+
+.photo-credit {
+  font-size: 13px;
+  color: #b8eaff;
 }
 
 .footer-links {
