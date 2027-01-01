@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fan Feedback | Space Jam 1996</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../scripts/feedback.js" defer></script>
+</head>
+<body class="content-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <!-- Site header -->
+  <header class="site-header">
+    <span class="brand">SPACE JAM</span>
+    <h1>Fan Feedback</h1>
+    <p>Tell us about your trip through the universe.</p>
+  </header>
+  <!-- Site navigation -->
+  <nav class="site-navigation" aria-label="Main navigation">
+    <details class="site-menu">
+      <summary>Explore the site</summary>
+      <ul class="site-menu-primary">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="cast-bios.html">Cast Bios</a></li>
+        <li><a href="the-filmmakers.html">The Filmmakers</a></li>
+        <li><a href="the-looney-tunes.html">The Looney Tunes</a></li>
+        <li><a href="the-bad-guys.html">The Bad Guys</a></li>
+        <li><a href="production-notes.html">Production Notes</a></li>
+        <li><a href="animation-development.html">Animation Development</a></li>
+        <li><a href="the-game-of-basketball.html">The Game of Basketball</a></li>
+        <li><a href="player-bios.html">Player Bios</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+      <p>More pages</p>
+      <ul class="site-menu-secondary">
+        <li><a href="bugs-bunny.html">Bugs Bunny</a></li>
+        <li><a href="daffy-duck.html">Daffy Duck</a></li>
+        <li><a href="taz.html">Taz</a></li>
+        <li><a href="tweety-sylvester.html">Tweety &amp; Sylvester</a></li>
+        <li><a href="porky-pig.html">Porky Pig</a></li>
+        <li><a href="elmer-fudd.html">Elmer Fudd</a></li>
+        <li><a href="road-runner-coyote.html">Road Runner &amp; Coyote</a></li>
+        <li><a href="souvenirs.html">Souvenirs</a></li>
+        <li><a href="movie-media.html">Movie Media</a></li>
+        <li><a href="feedback.html" aria-current="page">Feedback</a></li>
+      </ul>
+    </details>
+  </nav>
+  <!-- Main content -->
+  <main id="main-content" tabindex="-1" class="content-main feedback-main">
+    <!-- Return to the homepage -->
+    <nav class="home-nav" aria-label="Page navigation">
+      <a class="button" href="../index.html">← Home</a>
+    </nav>
+    <div class="content-panel">
+      <h2>Share your feedback</h2>
+      <p id="feedback-help">Choose your favorite destination and tell us what you think. All fields are required. This is a classroom demo: the form creates a local preview and does not send or store your response. Please do not include personal information.</p>
+      <form id="feedback-form" class="feedback-form" aria-describedby="feedback-help">
+        <div class="form-field">
+          <label for="favorite">Favorite planet (required)</label>
+          <select id="favorite" name="favorite" required>
+            <option value="">Choose a destination</option>
+            <option>Cast Bios</option>
+            <option>The Filmmakers</option>
+            <option>The Looney Tunes</option>
+            <option>The Bad Guys</option>
+            <option>Production Notes</option>
+            <option>Animation Development</option>
+            <option>The Game of Basketball</option>
+            <option>Player Bios</option>
+            <option>Gallery</option>
+          </select>
+        </div>
+        <fieldset class="form-field">
+          <legend>How was your experience? (required)</legend>
+          <div class="rating-options">
+            <label><input type="radio" name="rating" value="Great" required> Great</label>
+            <label><input type="radio" name="rating" value="Good" required> Good</label>
+            <label><input type="radio" name="rating" value="Needs improvement" required> Needs improvement</label>
+          </div>
+        </fieldset>
+        <div class="form-field">
+          <label for="comments">Your feedback (required)</label>
+          <textarea id="comments" name="comments" rows="5" maxlength="500" aria-describedby="comments-help" required></textarea>
+          <p id="comments-help" class="form-help">Maximum 500 characters.</p>
+        </div>
+        <button class="button" id="preview-button" type="submit" hidden>Preview feedback</button>
+        <noscript><p>Enable JavaScript to preview your feedback.</p></noscript>
+      </form>
+      <p id="feedback-status" role="status"></p>
+      <section class="card feedback-preview" id="feedback-preview" aria-labelledby="preview-heading" hidden>
+        <h2 id="preview-heading">Your feedback preview</h2>
+        <p><strong>Favorite planet:</strong> <span id="preview-favorite"></span></p>
+        <p><strong>Experience:</strong> <span id="preview-rating"></span></p>
+        <p><strong>Feedback:</strong></p>
+        <p id="preview-comments"></p>
+      </section>
+    </div>
+    <!-- Return to the homepage -->
+    <nav class="home-nav home-nav-bottom" aria-label="Return to home">
+      <a class="button" href="../index.html">← Home</a>
+    </nav>
+  </main>
+  <!-- Site footer -->
+  <footer class="site-footer">
+    <p><span class="desktop-copy">© 1996 Warner Bros. • A Space Jam Website Redesign</span><span class="mobile-copy">© 1996 Warner Bros.</span></p>
+  </footer>
+</body>
+</html>
