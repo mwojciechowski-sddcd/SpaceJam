@@ -1,10 +1,43 @@
 /* Space Jam - mobile-first layout */
 
+/* Design system */
+:root {
+  --palette-blue: #087EBD;
+  --palette-orange: #F15B35;
+  --palette-purple: #7310BD;
+  --palette-gold: #E6B83F;
+  --palette-red: #F71818;
+  --palette-green: #65B947;
+  --page-background: #0b1026;
+  --panel-background: #0c1026;
+  --card-background: #15152e;
+  --panel-translucent: #0c1026ed;
+  --bio-translucent: #0c1026ef;
+  --border-color: #454c79;
+  --text-color: #f3f1fa;
+  --white: #ffffff;
+  --heading-color: #f9e52e;
+  --planet-label-color: #ffeb35;
+  --focus-color: #a3f7f5;
+  --caption-color: #b8eaff;
+  --footer-color: #c7c7e8;
+  --button-text: #13112c;
+  --button-border: #ffe66a;
+  --button-hover: #ffec88;
+  --photo-border: #f7df93;
+
+  /* Shared sizing */
+  --card-padding: 18px;
+  --card-radius: 12px;
+  --large-radius: 18px;
+  --grid-gap: 16px;
+}
+
 body {
   font-family: Inter, Arial, sans-serif;
   font-size: 16px;
-  color: #f3f1fa;
-  background-color: #0b1026;
+  color: var(--text-color);
+  background-color: var(--page-background);
   background-image: url("../images/space-background.png");
   background-position: left top;
   background-size: auto 1000px;
@@ -13,11 +46,11 @@ body {
 }
 
 a {
-  color: #f9e52e;
+  color: var(--heading-color);
 }
 
 a:focus-visible, button:focus-visible {
-  outline: 3px solid #a3f7f5;
+  outline: 3px solid var(--focus-color);
   outline-offset: 4px;
 }
 
@@ -48,24 +81,24 @@ ul, ol {
   margin: 28px auto 16px;
   padding: 19px 10px 14px;
   text-align: center;
-  background: #0c1026;
-  border: 2px solid #454c79;
-  border-radius: 18px;
+  background: var(--panel-background);
+  border: 2px solid var(--border-color);
+  border-radius: var(--large-radius);
 }
 .brand {
   display: block;
-  color: #f9e52e;
+  color: var(--heading-color);
   font-size: clamp(31px, 11vw, 43px);
   font-weight: bold;
   line-height: 1.2;
 }
 .site-header h1:not(.brand), .site-header h2 {
-  color: white;
+  color: var(--white);
   font-size: 18px;
   margin: 8px 0 10px;
 }
 .site-header p {
-  color: #b8eaff;
+  color: var(--caption-color);
   font-size: 12px;
   margin: 0;
 }
@@ -84,7 +117,7 @@ ul, ol {
   width: auto;
   height: auto;
   padding: 8px;
-  background: #0c1026;
+  background: var(--panel-background);
   z-index: 5;
 }
 
@@ -114,14 +147,40 @@ ul, ol {
   gap: 12px;
   min-height: 145px;
   padding: 12px 14px;
-  background: #0c1026;
-  border: 2px solid #454c79;
-  border-radius: 18px;
-  color: #ffeb35;
+  background: var(--panel-background);
+  border: 2px solid var(--border-color);
+  border-radius: var(--large-radius);
+  border-left-color: var(--planet-accent, var(--border-color));
+  color: var(--planet-label-color);
   font-size: 13px;
   font-weight: bold;
   text-decoration: none;
 }
+/* Small accents from the design board, without changing the planet layout. */
+.planet-grid li:nth-child(6n + 1) {
+  --planet-accent: var(--palette-blue);
+}
+
+.planet-grid li:nth-child(6n + 2) {
+  --planet-accent: var(--palette-orange);
+}
+
+.planet-grid li:nth-child(6n + 3) {
+  --planet-accent: var(--palette-purple);
+}
+
+.planet-grid li:nth-child(6n + 4) {
+  --planet-accent: var(--palette-gold);
+}
+
+.planet-grid li:nth-child(6n + 5) {
+  --planet-accent: var(--palette-red);
+}
+
+.planet-grid li:nth-child(6n + 6) {
+  --planet-accent: var(--palette-green);
+}
+
 /* Keep a consistent image area without distorting the original planet artwork. */
 .planet-link img {
   width: 100%;
@@ -131,7 +190,7 @@ ul, ol {
   justify-self: center;
 }
 .planet-link:hover {
-  border-color: #f9e52e;
+  border-color: var(--heading-color);
 }
 
 /* Character grid */
@@ -157,11 +216,11 @@ ul, ol {
 }
 .character-card {
   min-width: 0;
-  padding: 18px;
+  padding: var(--card-padding);
   min-height: 384px;
-  background: #15152e;
-  border: 2px solid #454c79;
-  border-radius: 18px;
+  background: var(--card-background);
+  border: 2px solid var(--border-color);
+  border-radius: var(--large-radius);
 }
 .character-card img {
   width: 100%;
@@ -171,7 +230,7 @@ ul, ol {
 }
 .character-card h2 {
   font-size: 25px;
-  color: white;
+  color: var(--white);
   margin-bottom: 8px;
 }
 
@@ -198,9 +257,9 @@ ul, ol {
   width: 100%;
   padding: 12px;
   margin: auto;
-  background: #15152e;
-  border: 1px solid #454c79;
-  border-radius: 12px;
+  background: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
 }
 
 .bio-photo img {
@@ -210,14 +269,14 @@ ul, ol {
 }
 
 .biography {
-  background: #0c1026eF;
+  background: var(--bio-translucent);
   padding: 22px;
-  border-radius: 12px;
+  border-radius: var(--card-radius);
   margin: 20px 0;
 }
 
 .biography h2 {
-  color: #f9e52e;
+  color: var(--heading-color);
   font-size: 25px;
   margin-bottom: 14px;
 }
@@ -230,14 +289,14 @@ ul, ol {
 }
 
 .content-panel {
-  background: #0c1026ed;
-  padding: 18px;
-  border: 1px solid #454c79;
+  background: var(--panel-translucent);
+  padding: var(--card-padding);
+  border: 1px solid var(--border-color);
   border-radius: 14px;
 }
 
 .content-panel h2, .content-panel h3 {
-  color: #f9e52e;
+  color: var(--heading-color);
   margin-bottom: 12px;
 }
 
@@ -248,15 +307,15 @@ ul, ol {
 .cards, .score-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 16px;
+  gap: var(--grid-gap);
   margin: 16px 0;
 }
 
 .card, .slide {
-  background: #15152e;
-  border: 1px solid #454c79;
-  border-radius: 12px;
-  padding: 18px;
+  background: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+  padding: var(--card-padding);
   min-width: 0;
 }
 
@@ -265,12 +324,12 @@ ul, ol {
 }
 
 .role {
-  color: #a3f7f5;
+  color: var(--focus-color);
   font-size: 14px;
 }
 
 .card strong {
-  color: #a3f7f5;
+  color: var(--focus-color);
 }
 
 .action {
@@ -293,7 +352,7 @@ table {
 
 th, td {
   padding: 10px;
-  border-bottom: 1px solid #454c79;
+  border-bottom: 1px solid var(--border-color);
 }
 
 caption {
@@ -315,11 +374,11 @@ caption {
 
 /* Shared button appearance (Home, downloads, media actions and gallery controls). */
 .button, .carousel-controls button {
-  background: #f9d72f;
-  color: #13112c;
+  background: var(--palette-gold);
+  color: var(--button-text);
   padding: 10px 20px;
   min-width: 145px;
-  border: 1px solid #ffe66a;
+  border: 1px solid var(--button-border);
   border-radius: 9px;
   font-size: 17px;
   font-weight: bold;
@@ -327,8 +386,8 @@ caption {
   text-decoration: none;
 }
 .button:hover, .carousel-controls button:hover {
-  background: #ffec88;
-  color: #13112c;
+  background: var(--button-hover);
+  color: var(--button-text);
 }
 
 .carousel {
@@ -376,11 +435,11 @@ caption {
 
 .site-footer > p {
   display: inline-block;
-  background: #0c1026;
-  border: 1px solid #454c79;
+  background: var(--panel-background);
+  border: 1px solid var(--border-color);
   padding: 7px 10px;
   border-radius: 5px;
-  color: #c7c7e8;
+  color: var(--footer-color);
   font-size: 11px;
   margin: 0;
 }
@@ -400,7 +459,7 @@ caption {
 }
 
 figcaption {
-  color: #b8eaff;
+  color: var(--caption-color);
   font-size: 14px;
   padding: 8px 0;
   text-align: center;
@@ -420,7 +479,7 @@ figcaption {
   height: 220px;
   object-fit: contain;
   margin-bottom: 16px;
-  background: #0c1026;
+  background: var(--panel-background);
   border-radius: 8px;
 }
 
@@ -429,7 +488,7 @@ figcaption {
   height: 190px;
   object-fit: contain;
   margin-bottom: 16px;
-  background: #0c1026;
+  background: var(--panel-background);
   border-radius: 8px;
 }
 
@@ -446,7 +505,7 @@ figcaption {
 
 .sketch-grid img {
   height: 150px;
-  background: white;
+  background: var(--white);
   border-radius: 6px;
 }
 
@@ -482,7 +541,7 @@ figcaption {
 
 .photo-credit {
   font-size: 13px;
-  color: #b8eaff;
+  color: var(--caption-color);
 }
 
 .footer-links {
@@ -493,13 +552,13 @@ figcaption {
 .footer-links a {
   display: inline-block;
   padding: 4px 8px;
-  background: #0c1026;
-  border: 1px solid #454c79;
+  background: var(--panel-background);
+  border: 1px solid var(--border-color);
   border-radius: 4px;
 }
 
 .footer-links a:hover {
-  border-color: #f9e52e;
+  border-color: var(--heading-color);
 }
 
 /* Tablet and wider screens: increase columns and spacing. */
@@ -551,7 +610,7 @@ figcaption {
     grid-template-columns: 1fr;
     justify-items: center;
     align-content: start;
-    gap: 16px;
+    gap: var(--grid-gap);
     min-height: 211px;
     padding: 10px;
     text-align: center;
@@ -574,7 +633,7 @@ figcaption {
 
   .character-card img {
     aspect-ratio: 1;
-    border: 4px solid #f7df93;
+    border: 4px solid var(--photo-border);
     border-radius: 10px;
   }
 
@@ -584,7 +643,7 @@ figcaption {
 
   .character-role {
     display: block;
-    color: #a3f7f5;
+    color: var(--focus-color);
     font-size: 15px;
     margin-bottom: 6px;
   }
@@ -595,9 +654,9 @@ figcaption {
 
   .squad-heading {
     display: inline-block;
-    color: #f9e52e;
-    background: #0c1026;
-    border: 1px solid #454c79;
+    color: var(--heading-color);
+    background: var(--panel-background);
+    border: 1px solid var(--border-color);
     border-radius: 10px;
     padding: 12px 20px;
     font-size: 28px;
@@ -685,9 +744,9 @@ figcaption {
   margin: auto;
   padding: 10px 16px;
   min-height: 44px;
-  color: #f9e52e;
-  background: #0c1026;
-  border: 2px solid #454c79;
+  color: var(--heading-color);
+  background: var(--panel-background);
+  border: 2px solid var(--border-color);
   border-radius: 9px;
   font-weight: bold;
   cursor: pointer;
@@ -695,18 +754,18 @@ figcaption {
 
 .site-menu summary:hover,
 .site-menu summary:focus-visible {
-  border-color: #f9e52e;
+  border-color: var(--heading-color);
 }
 
 .site-menu summary:focus-visible {
-  outline: 3px solid #a3f7f5;
+  outline: 3px solid var(--focus-color);
   outline-offset: 4px;
 }
 
 .site-menu[open] {
   padding: 12px;
-  background: #0c1026;
-  border: 2px solid #454c79;
+  background: var(--panel-background);
+  border: 2px solid var(--border-color);
   border-radius: 12px;
 }
 
@@ -724,7 +783,7 @@ figcaption {
 }
 
 .site-menu p {
-  color: #b8eaff;
+  color: var(--caption-color);
   font-weight: bold;
   margin: 12px 0 0;
 }
@@ -740,13 +799,13 @@ figcaption {
 }
 
 .site-menu a:hover, .site-menu a:focus-visible {
-  background: #15152e;
+  background: var(--card-background);
   text-decoration: underline;
 }
 
 .site-menu a[aria-current="page"] {
-  color: #13112c;
-  background: #f9d72f;
+  color: var(--button-text);
+  background: var(--palette-gold);
   font-weight: bold;
   text-decoration: underline;
 }
