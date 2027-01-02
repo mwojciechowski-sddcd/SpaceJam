@@ -38,7 +38,7 @@ body {
   font-size: 16px;
   color: var(--text-color);
   background-color: var(--page-background);
-  background-image: url("../images/space-background.png");
+  background-image: url("../images/space-background.webp");
   background-position: left top;
   background-size: auto 1000px;
   background-repeat: repeat-y;
@@ -123,7 +123,7 @@ ul, ol {
 
 /* Home: a single column of horizontal planet links on mobile */
 .home-page {
-  background-image: url("../images/home-mobile-background.png");
+  background-image: url("../images/home-mobile-background.webp");
   background-size: auto 1670px;
 }
 
@@ -195,7 +195,7 @@ ul, ol {
 
 /* Character grid */
 .characters-page {
-  background-image: url("../images/characters-mobile-background.png");
+  background-image: url("../images/characters-mobile-background.webp");
   background-size: auto 1870px;
 }
 
@@ -225,6 +225,7 @@ ul, ol {
 .character-card img {
   width: 100%;
   aspect-ratio: 294 / 263;
+  height: auto;
   object-fit: contain;
   margin-bottom: 12px;
 }
@@ -242,7 +243,7 @@ ul, ol {
 
 /* Bio pages */
 .bio-page {
-  background-image: url("../images/bio-mobile-background.png");
+  background-image: url("../images/bio-mobile-background.webp");
   background-size: auto 1712px;
 }
 
@@ -265,6 +266,7 @@ ul, ol {
 .bio-photo img {
   width: 100%;
   aspect-ratio: 344 / 292;
+  height: auto;
   object-fit: contain;
 }
 
@@ -403,6 +405,7 @@ caption {
   width: 100%;
   max-width: 700px;
   max-height: 380px;
+  height: auto;
   object-fit: contain;
   margin: 0 auto 12px;
 }
@@ -454,6 +457,7 @@ caption {
 .photo-image {
   width: 100%;
   max-height: 280px;
+  height: auto;
   object-fit: contain;
   margin: 0 auto;
 }
@@ -642,7 +646,7 @@ figcaption {
   }
 
   body, .home-page, .characters-page {
-    background-image: url("../images/space-background.png");
+    background-image: url("../images/space-background.webp");
     background-size: 100% auto;
   }
   .site-header {
@@ -746,7 +750,7 @@ figcaption {
   }
 
   .bio-page {
-    background-image: url("../images/bio-desktop-background.png"), url("../images/bio-desktop-footer-background.png");
+    background-image: url("../images/bio-desktop-background.webp"), url("../images/bio-desktop-footer-background.webp");
     background-position: left top, left bottom;
     background-size: auto 67%, auto 33%;
     background-repeat: no-repeat;
